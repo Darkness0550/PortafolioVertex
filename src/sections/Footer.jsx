@@ -107,7 +107,7 @@ export default function Footer() {
               {modalType === 'terms' ? (
                 <>
                   <p><strong>1. Identificación</strong><br />
-                    Vertex Developers es la unidad tecnológica de la Corporación Pyramid, con sede en Cajamarca, Perú. Desarrollamos y operamos soluciones SaaS para empresas e instituciones educativas, incluyendo UBIX CONTROL, PyraChat, ConTalento, Pyramid Cert y otros sistemas propietarios.</p>
+                    Vertex Developers es la unidad tecnológica de la Corporación Pyramid, con sede en Cajamarca, Perú. Desarrollamos y operamos soluciones SaaS para empresas e instituciones educativas, incluyendo UBIX CONTROL, ConnectCRM, ConTalento, Pyramid Cert y otros sistemas propietarios.</p>
 
                   <p><strong>2. Objeto del servicio</strong><br />
                     Nuestros servicios consisten en plataformas de software como servicio (SaaS) accesibles vía web y aplicaciones móviles progresivas (PWA). El uso de cualquiera de nuestros productos implica la aceptación plena de estos términos.</p>

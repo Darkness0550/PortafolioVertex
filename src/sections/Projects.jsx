@@ -11,7 +11,7 @@ import pyramidStructuresVD from '../assets/video/PYRAMIDSTRUCTURESVD.mp4';
 import losAndesVD from '../assets/video/LOSANDESVD.mp4';
 
 const projects = [
-  { name: 'PyraChat CRM', company: 'Pyramid', year: '2026', desc: 'CRM omnicanal que centraliza WhatsApp, Facebook e Instagram en una sola plataforma, permitiendo gestionar conversaciones, clientes y oportunidades de venta desde un único lugar.', stack: 'NestJS · React · Supabase\nBullMQ · Socket.io · IA', link: 'crm.pyramid.edu.pe', video: crmVD },
+  { name: 'ConnectCRM', company: 'Pyramid', year: '2026', desc: 'CRM omnicanal que centraliza WhatsApp, Facebook e Instagram en una sola plataforma, permitiendo gestionar conversaciones, clientes y oportunidades de venta desde un único lugar.', stack: 'NestJS · React · Supabase\nBullMQ · Socket.io · IA', link: 'crm.pyramid.edu.pe', video: crmVD },
   { name: 'ConTalento', company: 'Empleabilidad PA', year: '2024', desc: 'Plataforma inteligente que conecta a empresas con los mejores candidatos, automatizando el proceso de selección y facilitando la búsqueda del empleo ideal.', stack: 'Next.js · Node · PostgreSQL', link: 'contalento.pe', video: contalentoVD },
   // { name: 'PyramidCert', company: 'Pyramid', year: '2023', desc: 'Emisión y validación de certificados inmutables.', stack: 'React · Express · Web3', link: '', video: 'https://www.w3schools.com/html/mov_bbb.mp4' },
   { name: 'PIA Asistente IA', company: 'Pyramid', year: '2025', desc: 'Asistente virtual inteligente disponible 24/7 que resuelve dudas, brinda soporte y guía a los usuarios de manera rápida y natural.', stack: 'Python · OpenAI · Redis', link: '', video: piaVD },

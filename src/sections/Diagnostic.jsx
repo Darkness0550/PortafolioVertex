@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 
 const options = [
-  { id: 'crm', icon: '💬', label: 'CRM / Comunicaciones', response: 'Sistema de referencia: PyraChat CRM\nProblema resuelto: Centralizar WhatsApp + Facebook + Instagram\nsin depender de respond.io ($X/mes ahorrados).\nStack implementado: NestJS · React · Supabase · WhatsApp Cloud API' },
+  { id: 'crm', icon: '💬', label: 'CRM / Comunicaciones', response: 'Sistema de referencia: ConnectCRM\nProblema resuelto: Centralizar WhatsApp + Facebook + Instagram\nsin depender de respond.io ($X/mes ahorrados).\nStack implementado: NestJS · React · Supabase · WhatsApp Cloud API' },
   { id: 'portal', icon: '🛍️', label: 'Portal / Marketplace', response: 'Sistema de referencia: ConTalento\nProblema resuelto: Autogestión de usuarios y matching de oportunidades a escala.\nStack implementado: Next.js · Node · PostgreSQL' },
   { id: 'lms', icon: '🎓', label: 'LMS / Educación', response: 'Sistema de referencia: Pyramid Academy LMS\nProblema resuelto: Soporte para 9,300+ usuarios con alta concurrencia.\nStack implementado: MERN Stack · AWS' },
   { id: 'ia', icon: '🤖', label: 'Asistente IA / Bot', response: 'Sistema de referencia: PIA Asistente IA\nProblema resuelto: Reducción de 60% en tickets de soporte repetitivos.\nStack implementado: Python · OpenAI · Redis' },

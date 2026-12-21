@@ -27,6 +27,13 @@ const apps = [
         desc: 'Aplicación digital para la inspección y evaluación de estructuras que permite a ingenieros y arquitectos registrar patologías, documentar daños con fotografías, evaluar niveles de severidad, generar reportes técnicos y gestionar alertas SOS ante emergencias.',
         stack: 'TypeScript · React Native · H2 · MySQL',
         playStoreUrl: 'https://play.google.com/store/apps/details?id=com.psinspect.mobile&pcampaignid=web_share'
+    },
+    {
+        name: 'Pyramid Academy',
+        year: '2026',
+        desc: 'Aplicación móvil de la plataforma educativa Pyramid Academy, para acceder a cursos, evaluaciones y recursos de aprendizaje desde el celular.',
+        stack: 'React Native · MERN Stack · AWS',
+        playStoreUrl: '' // TODO: pegar link de Google Play
     }
 ];
 
@@ -116,7 +123,7 @@ export default function Apps() {
                                         </div>
 
                                         {/* Botón a Google Play Store */}
-                                        <a
+                                        {app.playStoreUrl && <a
                                             href={app.playStoreUrl}
                                             target="_blank"
                                             rel="noopener noreferrer"
@@ -148,7 +155,7 @@ export default function Apps() {
                                                 <path d="M3.609 1.814L13.793 12 3.61 22.186c-.368-.328-.61-.83-.61-1.42V3.234c0-.59.242-1.092.61-1.42zm11.238 11.24L4.85 23.05c.343.14.733.167 1.137-.063l11.45-6.52-2.59-3.413zm2.467-2.008l3.195 1.819c1.026.585 1.026 1.54 0 2.124l-3.195 1.819-2.023-2.881 2.023-2.881zm-2.467-2.008l2.59-3.413-11.45-6.52c-.404-.23-.794-.203-1.137-.063l9.997 10.003z" />
                                             </svg>
                                             <span>Descargar en Google Play ↗</span>
-                                        </a>
+                                        </a>}
 
                                     </div>
                                 </div>

@@ -46,7 +46,7 @@ export default function Testimonial() {
             "
           </span>
           <h2 className="font-display text-primary" style={{ fontSize: 'clamp(21px, 3vw, 35px)', lineHeight: '1.5', marginBottom: '24px', position: 'relative', zIndex: 2 }}>
-            "Antes teníamos tres herramientas para lo que PyraChat hace solo. En dos meses teníamos el sistema vivo."
+            "Antes teníamos tres herramientas para lo que ConnectCRM hace solo. En dos meses teníamos el sistema vivo."
           </h2>
           <div className="font-code text-secondary" style={{ fontSize: '14px' }}>
             — Director de Operaciones, Pyramid Academy
