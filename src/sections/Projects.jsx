@@ -9,6 +9,8 @@ import piaVD from '../assets/video/PIAVD.mp4';
 import pyramidAcademyVD from '../assets/video/PYRAMIDACADEMYVD.mp4';
 import pyramidStructuresVD from '../assets/video/PYRAMIDSTRUCTURESVD.mp4';
 import losAndesVD from '../assets/video/LOSANDESVD.mp4';
+import summaVD from '../assets/video/SUMMAVD.mp4';
+import inspectVD from '../assets/video/INSPECTVD.mp4';
 
 const projects = [
   { name: 'ConnectCRM', company: 'Pyramid', year: '2026', desc: 'CRM omnicanal que centraliza WhatsApp, Facebook e Instagram en una sola plataforma, permitiendo gestionar conversaciones, clientes y oportunidades de venta desde un único lugar.', stack: 'NestJS · React · Supabase\nBullMQ · Socket.io · IA', link: 'crm.pyramid.edu.pe', video: crmVD },
@@ -20,8 +22,9 @@ const projects = [
   { name: 'Pyramid Academy LMS', company: 'Pyramid', year: '2017+', desc: 'Plataforma educativa virtual donde miles de estudiantes pueden acceder a cursos, evaluaciones y recursos de aprendizaje de forma sencilla e intuitiva.', stack: 'MERN Stack · AWS', link: 'pyramid.edu.pe', video: pyramidAcademyVD },
   { name: 'Pyramid Structures', company: 'Pyramid', year: '2024', desc: 'Web corporativa moderna para empresa de estructuras, mostrando servicios de ingeniería y construcción de manera profesional.', stack: 'React · Node · CSS', link: 'pyramid.com.pe', video: pyramidStructuresVD },
   { name: 'De Los Andes', company: 'Minería y Construcción', year: '2024', desc: 'Plataforma corporativa para empresa del sector minero y construcción, destacando sus proyectos, servicios y consultorías especializadas.', stack: 'React · Node · MySQL', link: 'losandes.ing', video: losAndesVD },
-  { name: 'Inspect', company: 'Pyramid', year: '2026', desc: 'Plataforma digital para la inspección y evaluación de edificaciones que permite registrar patologías y daños estructurales, documentar evidencias fotográficas, gestionar inspecciones y generar reportes técnicos.', stack: 'React · Node · MySQL', link: 'inspect.vertexdev.tech' },
-  { name: 'SUMMA', company: 'Vertex', year: '2026', desc: 'Plataforma digital de cotización que permite a las empresas generar cotizaciones de productos y servicios de manera rápida, sencilla y automatizada, optimizando sus procesos comerciales.', stack: 'React · Tailwind CSS · Vite', link: '' },
+  { name: 'Inspect', company: 'Pyramid', year: '2026', desc: 'Plataforma digital para la inspección y evaluación de edificaciones que permite registrar patologías y daños estructurales, documentar evidencias fotográficas, gestionar inspecciones y generar reportes técnicos.', stack: 'React · Node · MySQL', link: 'inspect.vertexdev.tech', video: inspectVD },
+  { name: 'SUMMA', company: 'Vertex', year: '2026', desc: 'Plataforma digital de cotización que permite a las empresas generar cotizaciones de productos y servicios de manera rápida, sencilla y automatizada, optimizando sus procesos comerciales.', stack: 'React · Tailwind CSS · Vite', link: '', video: summaVD },
+  { name: 'Xport', company: 'BimFlow', year: '2026', desc: 'Complemento para Revit que exporta por lotes láminas y vistas a PDF, DWG, DXF, PNG, JPG y TIFF, con selección personalizada, perfiles guardables y reporte de cada exportación, sin modificar el modelo original.', stack: 'C# · .NET · Revit API', link: '' },
 
   // { name: 'GeoMod SaaS', company: 'Vertex', year: '2025', desc: 'Plataforma especializada que permite procesar y visualizar mapas y datos geográficos complejos de manera accesible para cualquier usuario.', stack: 'React · Python · PostGIS', link: '', video: 'https://www.w3schools.com/html/mov_bbb.mp4' }
 ];
